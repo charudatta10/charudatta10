@@ -1,71 +1,44 @@
 # Dr. Charudatta Gurudas Korde
 
-I'm a researcher, educator, and developer working in edge AI, FPGA design, and cybersecurity. I completed my **PhD in VLSI at NIT Goa in 2025** with an **8.6/10 CGPA**. My doctoral research focused on accelerating generative adversarial networks on FPGA-based edge devices.
+**AI systems researcher · FPGA engineer · Educator**
 
-I taught incident response and vulnerability assessment and penetration testing at NFSU and led Basic Electronics labs as visiting faculty at GPCM. I also develop open-source tools and teaching material for computer graphics, compiler design, and cybersecurity.
+I study how to run generative models on edge devices with limited power and computing resources. During my PhD in VLSI at NIT Goa (2025), I worked on accelerating generative adversarial networks (GANs) on FPGAs. My current interests include quantization, dataflow design and hardware–software co-design.
 
-## CV, résumé, and portfolio
+[Portfolio](https://charudatta10.github.io/portfolio/) · [Academic CV](src/cv/cv.pdf) · [Résumé](src/resume/resume.pdf) · [Google Scholar](https://scholar.google.com/citations?user=wdLkz5MAAAAJ) · [ORCID](https://orcid.org/0000-0003-0055-4997)
 
-- [Academic CV (PDF)](src/cv/cv.pdf)
-- [Résumé (PDF)](src/resume/resume.pdf) · [Résumé image](assets/Charudatta%20Korde.png)
-- [Portfolio website](https://charudatta10.github.io/portfolio/) · [Deck (PDF)](src/portfolio/portfolio.pdf) · [Deck (PowerPoint)](src/portfolio/portfolio.pptx)
-- [Publications on Google Scholar](https://scholar.google.com/citations?user=wdLkz5MAAAAJ) · [ORCID](https://orcid.org/0000-0003-0055-4997)
+## Featured projects
 
----
+| Project | What you can explore |
+| --- | --- |
+| [AEDA](https://github.com/charudatta10/AEDA) | Build a small electronic design and inspect the drawings and results in an offline [sample report](https://charudatta10.github.io/AEDA/report.html). Written in Rust. |
+| [PGAN-DNN](https://github.com/charudatta10/PGAN-DNN) | Explore my early GAN training experiments from 2019, preserved in Python 2 and Keras. |
+| [Devanagari handwriting recognizer](https://github.com/charudatta10/devanagari-handwriting-recognizer) | Follow handwritten characters through preprocessing, segmentation and recognition in MATLAB. |
+| [LLM Wiki](https://github.com/charudatta10/llm-wiki) | Ingest documents and query a knowledge base from the Python command line. |
+| [Sitar–tabla separation](https://github.com/charudatta10/tabla_sitar_seperation) | Compare harmonic–percussive separation with Demucs on Indian classical music in Streamlit. |
+| [Research portfolio](https://github.com/charudatta10/portfolio) | Browse the [live site](https://charudatta10.github.io/portfolio/) for publications, teaching experience and software projects. |
 
-## 🔧 Tech Stack
+## Selected research
 
-```
-Languages     → Python · Verilog · JavaScript · PowerShell · Rust (learning)
-ML/DL         → PyTorch · Transformers · Scikit-learn · Streamlit
-FPGA          → Vivado · Quartus · NNGEN
-Graphics      → OpenGL · CG pipelines · Shading · Hidden Surface Removal
-Compilers     → Lexer/Parser · IR Generation · Code Optimization
-Security      → Malware Analysis · IDA Pro · Volatility · WinDBG · OllyDbg
-DevOps        → Docker · Podman · nerdctl · GitHub Actions · CI/CD
-Frontend      → React · HTML/CSS · Interactive SVG · Marp
-Docs          → Markdown · DOCX generation · LaTeX-style slide decks
-```
+My work explores how the design of a GAN affects both the images it generates and the hardware needed to run it.
 
----
+- [MFDFA-enhanced GAN for efficient synthetic image generation](https://doi.org/10.1109/ACCESS.2026.3677066) · IEEE Access, 2026
+- [Hardware acceleration of an evolutionary GAN with wavelet-based discrimination](https://doi.org/10.1109/ACCESS.2025.3642041) · IEEE Access, 2025
+- [Synthetic data generation using 2D multifractal detrended fluctuation analysis](https://doi.org/10.1109/ACCESS.2025.3603332) · IEEE Access, 2025
 
-## 🚀 Featured Projects
+## Engineering tools
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| **FPGA-Accelerated Generative AI** | GAN acceleration for low-power edge inference | Verilog · NNGEN · Kintex-7 |
-| **ShardX** | Peer-to-peer model training and inference | Distributed AI |
-| 🧬 **LLM Wiki** | CLI + presentation tool for exploring LLM architectures (Karpathy-inspired) | Python · Marp |
-| 🔬 **RF Signal Analyzer** | Streamlit app with modulation classification | Python · Streamlit · Podman |
-| 🧪 **Compiler Design Lab** | Interactive lexer → parser → IR → symbol table pipeline | HTML · JS |
-| 🦠 **Malware Analysis Quiz** | IDA Pro + Volatility scenario-based quiz app | HTML · JS |
-| 📚 **wiki-notes** | Markdown knowledge base with Pagefind full-text search | GitHub Pages · GitHub Actions |
-| 🗃️ **Charudatta Archive** | Personal archive site with hamburger nav & modular HTML partials | HTML · CSS · JS |
+- **FPGA design** — Verilog, Vivado, Quartus, NNGEN
+- **Machine learning** — Python, PyTorch, Transformers, scikit-learn
+- **Software and deployment** — Rust, JavaScript, Streamlit, Docker, GitHub Actions
+
+## Teaching
+
+I taught incident response and vulnerability assessment and penetration testing at NFSU and led Basic Electronics labs at GPCM. I also develop interactive exercises for computer graphics, compiler design and cybersecurity.
+
+[Portfolio slides (PDF)](src/portfolio/portfolio.pdf) · [PowerPoint](src/portfolio/portfolio.pptx)
 
 ---
 
-## 📊 GitHub Stats
-
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/charudatta10?cardType=github&fontFamily=&preferLogin=false)](https://git.io/awesome-stats-card)
-
----
-
-## Current Focus
-
-- **Edge AI and FPGA acceleration** — Exploring quantization, efficient dataflow, and hardware–software co-design for low-power generative AI inference.
-- **Distributed AI** — Exploring peer-to-peer model training and inference through ShardX.
-- **Applied cybersecurity** — Developing hands-on labs for incident response, vulnerability assessment, and penetration testing.
-- **Computer science education** — Building interactive labs and course material for computer graphics and compiler design.
-
----
-
-## 🌐 Links
-
-[![Wiki](https://img.shields.io/badge/Wiki-wiki--notes-bf5fff?style=flat-square&logo=markdown)](https://charudatta10.github.io/wiki-notes)
-[![GitHub](https://img.shields.io/badge/GitHub-charudatta10-181717?style=flat-square&logo=github)](https://github.com/charudatta10)
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=charudatta10)
-
----
 <p align="center">
   <a href="https://chaito10.github.io/PayMe/?name=Charudatta+G+Korde&upi=c10kotak%40ybl" target="_blank" rel="noopener noreferrer">
     <img
@@ -75,7 +48,6 @@ Docs          → Markdown · DOCX generation · LaTeX-style slide decks
   </a>
 </p>
 
-![Profile artwork](assets/ChatGPT%20Image%20May%2022%2C%202026%2C%2002_16_58%20PM.png)
 
 ---
 
